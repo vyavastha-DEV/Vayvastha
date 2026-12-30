@@ -1,0 +1,20 @@
+Vayvastha/
+├── Resources/
+├── main.py
+├── frontend/
+│   ├── __init__.py
+│   ├── screens/
+│   │   ├── login.py
+│   │   ├── dashboard.py
+│   │   ├── employees.py
+│   │   ├── attendance.py
+│   │   ├── materials.py
+│   │   └── production.py
+│   ├── components/
+│   │   ├── sidebar.py
+│   │   └── header.py
+│   └── theme.py
+├── backend/
+├── database/
+├── assets/
+└── requirements.txt

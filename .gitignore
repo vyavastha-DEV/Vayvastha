@@ -1,0 +1,35 @@
+# Exclude PDFs
+*.pdf
+*.PDF
+
+# Exclude images
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.gif
+*.GIF
+*.bmp
+*.BMP
+*.webp
+*.WEBP
+*.svg
+*.SVG
+*.ico
+*.ICO
+*.tif
+*.tiff
+*.heic
+
+# Python virtual environment and bytecode cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db
